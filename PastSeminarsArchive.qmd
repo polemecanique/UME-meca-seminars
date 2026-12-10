@@ -10,6 +10,20 @@ format:
 
 ## 2026 - 2027
 
+::::: {.talk-card}
+### 09th of November 2026 
+
+**Title:** Multiple solutions to contact problems with Coulomb's law of friction
+ <br>
+**Speaker:** Valentine Rey (Gem, Nantes)
+
+![](Resources/Documents/2026/Com_Rey.svg){width="50%" fig-align="center"}
+
+::: {.button}
+[<iconify-icon icon="fa-file-text-o" aria-label="Announcement"></iconify-icon> Abstract & Bio](Resources/Documents/2026/V_Rey.pdf){.button target="_blank"}
+:::
+
+:::::
 
 
 ::::: {.talk-card}
