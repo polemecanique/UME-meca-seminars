@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://polemecanique.github.io/UME-meca-seminars/Misc.html</loc>
-    <lastmod>2026-12-10T17:32:47.089Z</lastmod>
-  </url>
-  <url>
     <loc>https://polemecanique.github.io/UME-meca-seminars/PastSeminarsArchive.html</loc>
-    <lastmod>2026-12-10T17:32:47.089Z</lastmod>
-  </url>
-  <url>
-    <loc>https://polemecanique.github.io/UME-meca-seminars/Schedule.html</loc>
-    <lastmod>2026-12-10T17:32:47.255Z</lastmod>
-  </url>
-  <url>
-    <loc>https://polemecanique.github.io/UME-meca-seminars/Invitations.html</loc>
-    <lastmod>2026-12-10T17:32:47.089Z</lastmod>
+    <lastmod>2026-12-10T17:35:09.238Z</lastmod>
   </url>
   <url>
     <loc>https://polemecanique.github.io/UME-meca-seminars/index.html</loc>
-    <lastmod>2026-12-10T17:32:47.263Z</lastmod>
+    <lastmod>2026-12-10T17:35:09.431Z</lastmod>
+  </url>
+  <url>
+    <loc>https://polemecanique.github.io/UME-meca-seminars/Schedule.html</loc>
+    <lastmod>2026-12-10T17:35:09.422Z</lastmod>
+  </url>
+  <url>
+    <loc>https://polemecanique.github.io/UME-meca-seminars/Invitations.html</loc>
+    <lastmod>2026-12-10T17:35:09.238Z</lastmod>
+  </url>
+  <url>
+    <loc>https://polemecanique.github.io/UME-meca-seminars/Misc.html</loc>
+    <lastmod>2026-12-10T17:35:09.238Z</lastmod>
   </url>
 </urlset>
